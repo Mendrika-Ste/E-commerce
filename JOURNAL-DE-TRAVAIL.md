@@ -35,8 +35,8 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 |---|---|---|---|---|---|
 | 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` |Harena|TD-ecommerce-FlightPHP.pdf|Fait|b266084|
-| 1 | Table `categorie`, menu issu de la base |Mendrika| | | |
-| 2 | Table `produit`, liste des produits d'une catégorie |Mendrika| | | |
+| 1 | Table `categorie`, menu issu de la base |Mendrika|IA|Fait| |
+| 2 | Table `produit`, liste des produits d'une catégorie |Mendrika|IA|FAIT| |
 | 3 | Fiche produit |Mendrika| | | |
 | 4 | Backoffice : ajout et liste |Harena| | | |
 | 5 | Backoffice : modification |Harena| | | |
@@ -78,31 +78,62 @@ Un bloc par prompt. Copier le modèle.
 **Prompt envoyé :**
 
 ```text
-(coller ici le prompt complet)
+composer require flightphp/core
+bash: /usr/bin/composer : ne peut exécuter : le fichier requis n'a pas été trouvé
+Pourquoi ? Et donne moi des solutions
 ```
 
 **Réponse de l'IA (résumé en 2 à 5 lignes) :**
+> sudo apt update sudo apt install php8.3-cli sudo update-alternatives --config php php -v composer --version et relancer
 
-> ...
 
 **Utilisation de la réponse :** `utilisée telle quelle` / `utilisée après modification` / `rejetée`
 
 - **Modifications faites par l'étudiant et raison :**
 - **Vérification :** comment la réponse a été testée (exécution, test dans le navigateur, lecture du code)
 - **Fichier(s) et commit concernés :**
-- **Explication personnelle :** expliquer en 2 phrases le fonctionnement du code obtenu, avec les mots de l'étudiant
+- **Explication personnelle :** ce n'est pas un code mais une commande , mon composer n'a pas ete trouver due au manque de php8.3
 
 ### Prompt n° 2
 
 - **Date et heure :**
-- **Auteur :**
-- **Outil et modèle :**
-- **Étape concernée :**
-- **Objectif visé :**
+- **Auteur :**  Mendrika ANDRIALALAINA
+- **Outil et modèle :** ChatGPT 
+- **Étape concernée :** 1 et 2
+- **Objectif visé :** Savoir l'utilisation de SQLite
 
 **Prompt envoyé :**
 
 ```text
+Comment utiliser SQLite?Peut tu m'envoyer une verion .db,.sqlite,et .md de la transformation de ce fichier ? (le .md sert au comment inserer/entrer/selct/... dans SQLite terminale si ca existe)
+```
+
+**Réponse de l'IA (résumé) :**
+
+> les 3 fichiers 
+>  des explications (select ,insert ,... sont toujours les meme qu'en SQL)
+> Affirmation et entrer de SQLite dans le terminal
+
+**Utilisation de la réponse :** le db utilisee tel quelle
+
+- **Modifications faites par l'étudiant et raison :** aucune car tout y est dans le .db  
+- **Vérification :** test dans le terminal
+- **Fichier(s) et commit concernés :** shop.db,schema.sql
+- **Explication personnelle :** categorie (tout les categorie selon l'html du sujet),photo_produit(table pour les photos ayant une FK de produits pour facilite ),produits (information pour chaque produit)
+
+
+### Prompt n° 3
+
+- **Date et heure :**
+- **Auteur :** 
+- **Outil et modèle :**  
+- **Étape concernée :** 
+- **Objectif visé :** 
+
+**Prompt envoyé :**
+
+```text
+Comment utiliser SQLite?
 ```
 
 **Réponse de l'IA (résumé) :**
@@ -115,6 +146,10 @@ Un bloc par prompt. Copier le modèle.
 - **Vérification :**
 - **Fichier(s) et commit concernés :**
 - **Explication personnelle :**
+
+
+
+
 
 *(ajouter autant de blocs que nécessaire)*
 
