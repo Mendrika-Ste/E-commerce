@@ -10,19 +10,19 @@
 
 | Champ | Valeur |
 |---|---|
-| Promotion / groupe | |
-| Date du TD | |
+| Promotion / groupe | P-19/A |
+| Date du TD |15 decembre 2026 |
 | Dépôt Git (URL) | https://... |
 | Branche rendue | `main` |
 | Dernier commit rendu (hash) | |
-| Lien vers le dépôt public ou accès donné à l'enseignant | |
+| Lien vers le dépôt public ou accès donné à l'enseignant | https://github.com/Mendrika-Ste/E-commerce |
 
 ### Membres du groupe
 
 | N° | Nom | Prénom | Numéro d'étudiant | E-mail | Identifiant Git (pseudo et e-mail des commits) |
 |---|---|---|---|---|---|
-| 1 | | | | | |
-| 2 | | | | | |
+| 1 |RANDRIANIAINA |HARENA SAROBIDY |ETU004699|harenasarobidyrandrianiaina@gmail.com |Mosa-Be (harenasarobidyrandrianiaina@gmail.com) |
+| 2 |ANDRIALALAINA |Mendrika Stephanie |ETU004731|mendrika.ste01@gmail.com|Mendrika-Ste(mendrika.ste01@gmail.com)|
 
 > L'identifiant Git doit correspondre aux auteurs des commits (`git config user.name` et `git config user.email`). Chaque membre fait ses propres commits depuis son compte.
 
