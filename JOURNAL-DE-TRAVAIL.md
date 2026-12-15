@@ -34,14 +34,14 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 |---|---|---|---|---|---|
-| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | | | | |
-| 1 | Table `categorie`, menu issu de la base | | | | |
-| 2 | Table `produit`, liste des produits d'une catégorie | | | | |
-| 3 | Fiche produit | | | | |
-| 4 | Backoffice : ajout et liste | | | | |
-| 5 | Backoffice : modification | | | | |
-| 6 | Backoffice : suppression, photos multiples | | | | |
-| 7 | CRUD catégorie, validations | | | | |
+| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` |Harena|TD-ecommerce-FlightPHP.pdf| | |
+| 1 | Table `categorie`, menu issu de la base |Mendrika| | | |
+| 2 | Table `produit`, liste des produits d'une catégorie |Mendrika| | | |
+| 3 | Fiche produit |Mendrika| | | |
+| 4 | Backoffice : ajout et liste |Harena| | | |
+| 5 | Backoffice : modification |Harena| | | |
+| 6 | Backoffice : suppression, photos multiples |Harena| | | |
+| 7 | CRUD catégorie, validations |Mendrika| | | |
 
 ---
 
@@ -52,9 +52,9 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 | Date | Début | Fin | Auteur | Étape | Travail réalisé | Fichiers touchés | Commit(s) | Résultat (OK, partiel, bloqué) |
 |---|---|---|---|---|---|---|---|---|
 | *Exemple* 15/12/2026 | 08:30 | 09:10 | Prénom NOM | 1 | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK |
-| | | | | | | | | |
-| | | | | | | | | |
-| | | | | | | | | |
+|15/12/2026 | | | | | | | | |
+|15/12/2026 | | | | | | | | |
+|15/12/2026 | | | | | | | | |
 
 ---
 
@@ -62,15 +62,18 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 
 Tout prompt envoyé à une IA (ChatGPT, Claude, Copilot, Gemini, etc.) est consigné ici, y compris les questions courtes. Le prompt est copié **tel quel**. Si aucune IA n'a été utilisée, l'écrire clairement : « Aucune IA utilisée ».
 
+>> Commits (hash courts)?Comment retrouver ces hash courts ?
+
+
 Un bloc par prompt. Copier le modèle.
 
 ### Prompt n° 1
 
-- **Date et heure :**
-- **Auteur :** Prénom NOM
-- **Outil et modèle :** (exemple : Claude Sonnet, ChatGPT, GitHub Copilot)
-- **Étape concernée :**
-- **Objectif visé :**
+- **Date et heure :**  15/12/2026 15h00
+- **Auteur :** Harena RANDRIANIAINA
+- **Outil et modèle :**  ChatGPT
+- **Étape concernée :** 0
+- **Objectif visé :** Savoir le comment 
 
 **Prompt envoyé :**
 
