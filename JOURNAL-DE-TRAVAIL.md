@@ -124,11 +124,11 @@ Comment utiliser SQLite?Peut tu m'envoyer une verion .db,.sqlite,et .md de la tr
 
 ### Prompt n° 3
 
-- **Date et heure :**
-- **Auteur :** 
-- **Outil et modèle :**  
-- **Étape concernée :** 
-- **Objectif visé :** 
+- **Date et heure :** 15/12/2026
+- **Auteur :** Harena RANDRIANIAINA
+- **Outil et modèle :** ChatGPT
+- **Étape concernée :** Configuration et utilisation de la base de données SQLite.
+- **Objectif visé :** Comprendre comment utiliser SQLite dans le projet E-commerce pour stocker et gérer les produits et les catégories.
 
 **Prompt envoyé :**
 
@@ -138,20 +138,29 @@ Comment utiliser SQLite?
 
 **Réponse de l'IA (résumé) :**
 
-> ...
+L'IA m'a expliqué que SQLite est un système de gestion de base de données qui stocke les données dans un fichier `.db`, sans nécessiter de serveur de base de données. Elle m'a montré comment :
+- Créer et utiliser une base de données SQLite.
+- Se connecter à SQLite avec PDO en PHP.
+- Exécuter des requêtes SQL.
+- Ajouter, modifier, afficher et supprimer des données.
+- Gérer les relations entre les tables avec les clés étrangères.
 
 **Utilisation de la réponse :**
 
-- **Modifications faites par l'étudiant et raison :**
-- **Vérification :**
+- **Modifications faites par l'étudiant et raison :** J'ai utilisé SQLite comme système de stockage pour mon projet E-commerce. J'ai configuré la connexion PDO dans `public/index.php` pour accéder à la base `data/shop.db`. J'ai également utilisé les modèles PHP pour effectuer les opérations sur les produits et les catégories.
+
+- **Vérification :** J'ai vérifié la connexion à la base de données et le fonctionnement des opérations sur les produits. J'ai également vérifié la présence de la table `photo_produit` pour gérer les photos multiples.
+
 - **Fichier(s) et commit concernés :**
-- **Explication personnelle :**
+  - `data/shop.db`
+  - `sql/schema.sql`
+  - `public/index.php`
+  - `app/models/produit.php`
+  - `app/models/categorie.php`
 
+  Commit : à compléter avec le nom ou le hash du commit Git correspondant.
 
-
-
-
-*(ajouter autant de blocs que nécessaire)*
+- **Explication personnelle :** SQLite permet de stocker les données directement dans un fichier. Dans mon projet, PHP utilise PDO pour se connecter à la base de données et effectuer les opérations nécessaires. Cela permet de gérer les produits, les catégories et les photos sans installer un serveur de base de données séparé.
 
 ### Récapitulatif des prompts
 
