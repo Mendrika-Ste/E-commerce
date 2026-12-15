@@ -34,13 +34,13 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 |---|---|---|---|---|---|
-| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` |Harena|TD-ecommerce-FlightPHP.pdf|Fait|b266084|
-| 1 | Table `categorie`, menu issu de la base |Mendrika|IA|Fait| |
-| 2 | Table `produit`, liste des produits d'une catégorie |Mendrika|IA|FAIT| |
-| 3 | Fiche produit |Mendrika| | | |
-| 4 | Backoffice : ajout et liste |Harena| | | |
-| 5 | Backoffice : modification |Harena| | | |
-| 6 | Backoffice : suppression, photos multiples |Harena| | | |
+| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` |Harena|TD-ecommerce-FlightPHP.pdf|terminer|b266084|
+| 1 | Table `categorie`, menu issu de la base |Mendrika|IA|termine| |
+| 2 | Table `produit`, liste des produits d'une catégorie |Mendrika|IA|termine|9766db8|
+| 3 | Fiche produit |Mendrika|IA| termine| |
+| 4 | Backoffice : ajout et liste |Harena|IA|termine |81ceea9 |
+| 5 | Backoffice : modification |Harena|IA|termine |81ceea9 |
+| 6 | Backoffice : suppression, photos multiples |Harena|IA| |81ceea9 |
 | 7 | CRUD catégorie, validations |Mendrika| | | |
 
 ---
