@@ -34,7 +34,7 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 |---|---|---|---|---|---|
-| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` |Harena|TD-ecommerce-FlightPHP.pdf| | |
+| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` |Harena|TD-ecommerce-FlightPHP.pdf|Fait|b266084|
 | 1 | Table `categorie`, menu issu de la base |Mendrika| | | |
 | 2 | Table `produit`, liste des produits d'une catégorie |Mendrika| | | |
 | 3 | Fiche produit |Mendrika| | | |
