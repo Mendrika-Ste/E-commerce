@@ -35,12 +35,12 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 |---|---|---|---|---|---|
 | 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` |Harena|TD-ecommerce-FlightPHP.pdf|terminer|b266084|
-| 1 | Table `categorie`, menu issu de la base |Mendrika|IA|termine| |
+| 1 | Table `categorie`, menu issu de la base |Mendrika|IA|termine|9766db8|
 | 2 | Table `produit`, liste des produits d'une catégorie |Mendrika|IA|termine|9766db8|
 | 3 | Fiche produit |Mendrika|IA|termine|8180b75|
 | 4 | Backoffice : ajout et liste |Harena|IA|termine |81ceea9 |
 | 5 | Backoffice : modification |Harena|IA|termine |81ceea9 |
-| 6 | Backoffice : suppression, photos multiples |Harena|IA| |81ceea9 |
+| 6 | Backoffice : suppression, photos multiples |Harena|IA|termine|81ceea9 |
 | 7 | CRUD catégorie, validations |Mendrika| | | |
 
 ---
@@ -51,7 +51,6 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 
 | Date | Début | Fin | Auteur | Étape | Travail réalisé | Fichiers touchés | Commit(s) | Résultat (OK, partiel, bloqué) |
 |---|---|---|---|---|---|---|---|---|
-| *Exemple* 15/12/2026 | 08:30 | 09:10 | Prénom NOM | 1 | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK |
 |15/12/2026 | | | | | | | | |
 |15/12/2026 | | | | | | | | |
 |15/12/2026 | | | | | | | | |
@@ -61,9 +60,6 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 ## 4. Journal des prompts (usage d'une IA)
 
 Tout prompt envoyé à une IA (ChatGPT, Claude, Copilot, Gemini, etc.) est consigné ici, y compris les questions courtes. Le prompt est copié **tel quel**. Si aucune IA n'a été utilisée, l'écrire clairement : « Aucune IA utilisée ».
-
->> Commits (hash courts)?Comment retrouver ces hash courts ?
-
 
 Un bloc par prompt. Copier le modèle.
 
@@ -96,7 +92,7 @@ Pourquoi ? Et donne moi des solutions
 
 ### Prompt n° 2
 
-- **Date et heure :**
+- **Date et heure :**   15/12/2026
 - **Auteur :**  Mendrika ANDRIALALAINA
 - **Outil et modèle :** ChatGPT 
 - **Étape concernée :** 1 et 2
@@ -120,6 +116,7 @@ Comment utiliser SQLite?Peut tu m'envoyer une verion .db,.sqlite,et .md de la tr
 - **Vérification :** test dans le terminal
 - **Fichier(s) et commit concernés :** shop.db,schema.sql
 - **Explication personnelle :** categorie (tout les categorie selon l'html du sujet),photo_produit(table pour les photos ayant une FK de produits pour facilite ),produits (information pour chaque produit)
+
 
 
 ### Prompt n° 3
@@ -222,13 +219,12 @@ git shortlog -sne --all
 
 ## 8. Liste de contrôle avant rendu
 
-- [ ] Le dépôt est accessible à l'enseignant (public ou accès accordé)
-- [ ] Le lien du dépôt et le hash du dernier commit sont renseignés (section 1)
-- [ ] Tous les membres ont des commits à leur nom
+- [x] Le dépôt est accessible à l'enseignant (public ou accès accordé)
+- [x] Le lien du dépôt et le hash du dernier commit sont renseignés (section 1)
+- [x] Tous les membres ont des commits à leur nom
 - [ ] Les messages de commit suivent le format `[etape-N] description courte`
-- [ ] Le fichier `sql/schema.sql` crée la base et insère des données de test
-- [ ] Le projet démarre avec `composer install` puis `php -S localhost:8000 -t public`
+- [x] Le fichier `sql/schema.sql` crée la base et insère des données de test
+- [x] Le projet démarre avec `composer install` puis `php -S localhost:8000 -t public`
 - [ ] Les sections 2, 3, 4 et 6 sont remplies
-- [ ] Chaque prompt IA figure dans la section 4, avec son auteur
+- [x] Chaque prompt IA figure dans la section 4, avec son auteur
 - [ ] Les lignes d'exemple ont été supprimées
-
