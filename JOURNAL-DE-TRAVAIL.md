@@ -37,7 +37,7 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 | 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` |Harena|TD-ecommerce-FlightPHP.pdf|terminer|b266084|
 | 1 | Table `categorie`, menu issu de la base |Mendrika|IA|termine| |
 | 2 | Table `produit`, liste des produits d'une catégorie |Mendrika|IA|termine|9766db8|
-| 3 | Fiche produit |Mendrika|IA| termine| |
+| 3 | Fiche produit |Mendrika|IA|termine|8180b75|
 | 4 | Backoffice : ajout et liste |Harena|IA|termine |81ceea9 |
 | 5 | Backoffice : modification |Harena|IA|termine |81ceea9 |
 | 6 | Backoffice : suppression, photos multiples |Harena|IA| |81ceea9 |
